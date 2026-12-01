@@ -10,3 +10,6 @@
 | Week 13 | Integración por fracciones parciales |
 | Calculo | Ejercicios de Cálculo Mental (preguntas) |
 | Calculo | Respuestas del ejercicios de Cálculo Mental |
+| Concurso Integrales | Fase 1|
+| Concurso Integrales | Fase 2 |
+
